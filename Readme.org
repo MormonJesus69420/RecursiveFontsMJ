@@ -38,4 +38,4 @@ I have also used FontForge to adjust font metadata.
 
 ** Versions Used
 + Recursive font version: 1.084
-+ Nerd Fonts version: 2.1.0
++ Nerd Fonts version: 3.5.1
